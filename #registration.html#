@@ -1,0 +1,185 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<HTML LANG="ja">
+<HEAD>
+  <TITLE>DMA2027 - Registration</TITLE>
+  <META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <META HTTP-EQUIV="content-style-type" CONTENT="text/css; charset=UTF-8">
+  <LINK REL="stylesheet" TYPE="text/css" HREF="./ono2.css">
+  <META HTTP-EQUIV="CONTENT-SCRIPT-TYPE" CONTENT="text/javascript">
+  <LINK rel="INDEX" href="./index.html">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root { --pico-font-family: "Noto Sans JP", system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji","Segoe UI Emoji"; }
+    header.hero { padding: 4rem 0 2rem; background: var(--pico-muted-border-color); border-bottom: 1px solid var(--pico-muted-border-color); }
+    .card { border: 1px solid var(--pico-muted-border-color); border-radius: 12px; padding: 1rem; background: var(--pico-card-background-color); }
+    footer { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--pico-muted-border-color); font-size: 0.95rem; }
+
+    table { width: 100%; }
+    thead th { white-space: nowrap; }
+    td.amount { text-align: right; font-variant-numeric: tabular-nums; }
+    .note { color: var(--pico-muted-color); }
+    .buttons a + a { margin-left: .5rem; }
+  </style>
+
+  <!-- OGP -->
+  <meta property="og:title" content="DMA2027 - Registration">
+  <meta property="og:description" content="Registration information for DMA2027">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://onolab.github.io/dma2027/registration.html">
+  <meta property="og:image" content="https://onolab.github.io/dma2027/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+</HEAD>
+
+<header class="container hero">
+  <!-- DMA ロゴ（index.htmlと同じSVGを貼り付け） -->
+  <div style="max-width:360px; margin-bottom:1.5rem;">
+    <!-- index.html で使っている DMA ロゴSVG をそのまま貼ってください -->
+  </div>
+
+  <h1>Registration</h1>
+  <p><strong>March 16–20, 2027</strong> ·  Messe, Matsue, Japan</p>
+  <p>
+    Please find the registration categories and fees below. All dates are in <abbr title="Anywhere on Earth">AOE</abbr>.
+  </p>
+  <p class="buttons">
+  <a href="./" class="button">Back to Home</a>
+  <!-- <a href="https://forms.gle/SrJUaMP9EHQodkCa6" class="button">Participation &amp; Presentation Survey</a> -->
+  <a href="https://app.payvent.net/embedded_forms/show/694d3d9bd09a172b82ff47e8?locale=en"
+     class="button primary"
+     target="_blank" rel="noopener">
+    Register &amp; Pay (Payvent)
+  </a>
+</p>
+
+
+</header>
+
+<main class="container">
+
+  <article class="card">
+  <h3>Fees</h3>
+
+  <div style="overflow-x:auto">
+    <table role="grid" class="fees">
+      <thead>
+        <tr>
+          <th scope="col" style="min-width:12rem;">Category</th>
+          <th scope="col" style="text-align:center;">
+            Early
+            <span class="period">until Dec 10 (AOE)</span>
+          </th>
+          <th scope="col" style="text-align:center;">
+            Late
+            <span class="period">Dec 11 –  Jan 31 (AOE)</span>
+          </th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Regular</th>
+          <td class="amount">12,000</td>
+          <td class="amount">15,000</td>
+        </tr>
+        <tr>
+          <th scope="row">Student</th>
+          <td class="amount">8,000</td>
+          <td class="amount">12,000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <!-- Fees 表の直下にも同じCTAをもう一つ（スクロール後の離脱を防ぐ） -->
+  <p style="margin-top: .75rem;">
+  <a href="https://app.payvent.net/embedded_forms/show/694d3d9bd09a172b82ff47e8?locale=en"
+     class="button primary"
+     target="_blank" rel="noopener">
+    Register &amp; Pay (Payvent)
+    </a>
+  </p>
+
+  <p class="note" style="margin-top:.5rem;">
+    All fees are in JPY. Dates shown above are <abbr title="Anywhere on Earth">AOE</abbr>.
+  </p>
+</article>
+
+
+  
+  <article class="card" style="margin-top:1rem;">
+    <h3>What is included</h3>
+    <ul>
+      <li>Access to all sessions</li>
+      <!-- <li>Workshop dinner</li> --> 
+      <li>Excursion </li>
+      <li>Coffee breaks</li>
+    </ul>
+<!--    <p class="note">The excursion may require a separate fee (not a lot) depending on the number of participants.</p> -->
+  </article>
+
+<!--  <article class="card" style="margin-top:1rem;">
+    <h3>Payment &amp; Receipt</h3>
+    <p>
+      Payment instructions will be announced to registered participants by email.
+      A receipt (領収書) will be provided upon request. Please indicate the addressee for the receipt in the survey form.
+    </p>
+  </article> -->
+
+<article class="card" style="margin-top:1rem;">
+  <h3>Payment &amp; Receipt</h3>
+  <p>
+    Please complete your registration and payment via Payvent. After a successful payment,
+    you can download your receipt directly on the Payvent page at any time.
+    A confirmation email will also be sent.
+  </p>
+<!--  <p>
+    If you need the receipt addressee to appear in a specific way, please enter it in the
+    “Receipt name / addressee” field on the Payvent form.
+    If you require a pro forma invoice or have issues with online payment, please contact us.
+  </p> -->
+  <p>
+    <a href="https://app.payvent.net/embedded_forms/show/694d3d9bd09a172b82ff47e8?locale=en"
+       class="button primary"
+       target="_blank" rel="noopener">
+      Register &amp; Pay (Payvent)
+    </a>
+  </p>
+</article>
+
+  
+  <article class="card" style="margin-top:1rem;">
+    <h3>Cancellation &amp; Refund Policy</h3>
+    <p>
+      Cancellations are generally not accepted. If the workshop is cancelled due to organizer circumstances,
+      full refunds will be issued.
+    </p>
+  </article>
+
+  <section style="margin-top:1rem;">
+    <a href="./" class="button">Back to Home</a>
+  </section>
+</main>
+
+<footer class="container">
+  <p>Supported by JSPS KAKENHI 22H00513, and the National Research Foundation of Korea (RS-2025-00523206).</p>
+  <p>Contact: <a href="https://www.tcs.mi.i.nagoya-u.ac.jp/~ono/">Hirotaka Ono</a></p>
+  <small id="last-update">Last update: -- </small>
+</footer>
+
+<script>
+  (function () {
+    var el = document.getElementById("last-update");
+    if (!el) return;
+    var modified = new Date(document.lastModified);
+    if (isNaN(modified.getTime())) return;
+    var day = modified.getDate();
+    var monthNames = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+    var month = monthNames[modified.getMonth()];
+    var year = modified.getFullYear();
+    el.textContent = "Last update: " + day + " " + month + " " + year;
+  })();
+</script>
+</HTML>
